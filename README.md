@@ -16,7 +16,7 @@
 
 ---
 
-##ABOUT ME
+ABOUT ME
 
 <img align="right" width="290" src="https://github-readme-stats.vercel.app/api?username=Masa010pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=00D4FF"/>
 
@@ -34,7 +34,7 @@ My interests combine networking, artificial intelligence, cloud infrastructure a
 
 ---
 
-## 02 — NETWORK ENGINEERING
+NETWORK ENGINEERING
 
 <div align="center">
 
@@ -46,7 +46,7 @@ My interests combine networking, artificial intelligence, cloud infrastructure a
 
 My primary engineering interest is designing, configuring, understanding and troubleshooting network infrastructure.
 
-### Areas of Focus
+Areas of Focus
 
 - Enterprise network design and configuration.
 - Routing and switching.
@@ -60,7 +60,7 @@ My primary engineering interest is designing, configuring, understanding and tro
 - Packet analysis and network diagnostics.
 - LAN, WAN and distributed network infrastructure.
 
-### Networking Technologies
+Networking Technologies
 
 <div align="center">
 
@@ -77,7 +77,7 @@ My primary engineering interest is designing, configuring, understanding and tro
 
 ---
 
-## 03 — ARTIFICIAL INTELLIGENCE
+ARTIFICIAL INTELLIGENCE
 
 <div align="center">
 
@@ -87,7 +87,7 @@ My primary engineering interest is designing, configuring, understanding and tro
 
 Exploring intelligent systems that can reason, automate tasks, process information and improve how technology operates.
 
-### Areas of Focus
+Areas of Focus
 
 - Artificial Intelligence and Machine Learning.
 - Large Language Models (LLMs).
@@ -99,7 +99,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 - Model deployment and inference.
 - Integration of AI into practical applications.
 
-### AI Technologies
+AI Technologies
 
 <div align="center">
 
@@ -115,7 +115,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 ---
 
-## 04 — CLOUD COMPUTING & INFRASTRUCTURE
+CLOUD COMPUTING & INFRASTRUCTURE
 
 <div align="center">
 
@@ -123,7 +123,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 </div>
 
-### Areas of Focus
+Areas of Focus
 
 - Cloud infrastructure and cloud networking.
 - Server administration.
@@ -135,7 +135,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 - Deployment and infrastructure automation.
 - Storage, networking and server architecture.
 
-### Technologies
+Technologies
 
 <div align="center">
 
@@ -145,7 +145,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 ---
 
-## 05 — SOFTWARE ENGINEERING
+SOFTWARE ENGINEERING
 
 <div align="center">
 
@@ -153,7 +153,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 </div>
 
-### Areas of Focus
+Areas of Focus
 
 - Android application development.
 - Java and Kotlin development.
@@ -165,7 +165,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 - Network management and automation tools.
 - Cross-platform and integrated systems.
 
-### Development Tools
+Development Tools
 
 <div align="center">
 
@@ -175,7 +175,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 ---
 
-## 06 — PROGRAMMING LANGUAGES
+PROGRAMMING LANGUAGES
 
 ### My Expertise
 
@@ -185,7 +185,7 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 </div>
 
-### Other Languages
+Other Languages
 
 <div align="center">
 
@@ -207,9 +207,9 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 ---
 
-## 07 — PROJECTS & ENGINEERING WORK
+PROJECTS & ENGINEERING WORK
 
-### MASANSO DHCP SENTINEL
+MASANSO DHCP SENTINEL
 
 **Network Diagnostics & Rogue DHCP Detection**
 
@@ -224,7 +224,7 @@ A proposed network diagnostic application designed to work with MikroTik RouterO
 - Generate diagnostic reports.
 - Support email and Telegram notifications.
 
-### LAN-Based E-Commerce System
+LAN-Based E-Commerce System
 
 A local-network e-commerce concept focused on local connectivity, application communication and system integration.
 
@@ -232,13 +232,13 @@ A local-network e-commerce concept focused on local connectivity, application co
 
 Exploring locally hosted AI systems that can operate without relying entirely on cloud-based services.
 
-### Android Calculator Application
+Android Calculator Application
 
 An Android application project focused on interface design, application logic and development fundamentals.
 
 ---
 
-## 08 — TECHNOLOGY VISION
+TECHNOLOGY VISION
 
 <div align="center">
 
@@ -260,7 +260,7 @@ My long-term direction is to work at the intersection of:
 
 ---
 
-## 09 — GITHUB ANALYTICS
+GITHUB ANALYTICS
 
 <div align="center">
 
@@ -274,7 +274,7 @@ My long-term direction is to work at the intersection of:
 
 ---
 
-## 10 — CONTRIBUTION ACTIVITY
+CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -286,7 +286,7 @@ My long-term direction is to work at the intersection of:
 
 ---
 
-## 11 — CONNECT
+CONNECT
 
 <div align="center">
 
