@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020024,50:090979,100:00D4FF&text=MASANSO%20DAVID&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=BUILDING%20INTELLIGENT%20NETWORKS&descAlignY=58&descSize=18&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=BUILDING+INTELLIGENT+NETWORKS;NETWORK+ENGINEERING+%7C+AI+%7C+CLOUD;SOFTWARE+ENGINEERING+%7C+SYSTEM+ARCHITECTURE;ENGINEERING+WHAT+COMES+NEXT." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=BUILDING+INTELLIGENT+NETWORKS;NETWORK+ENGINEERING+%7C+AI+%7C+CLOUD;SOFTWARE+ENGINEERING+%7C+SYSTEM+ARCHITECTURE;ENGINEERING+WHAT+COMES+NEXT."/>
 
 <br/>
 
@@ -179,140 +179,38 @@ Exploring intelligent systems that can reason, automate tasks, process informati
 
 ### My Expertise
 
-These are the languages I actively work with and develop my capabilities in.
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java,kotlin,python,c&theme=dark&perline=4"/>
 
 </div>
 
-| Language | Focus |
-|---|---|
-| Java | Application development, Android and object-oriented programming |
-| Kotlin | Android development and modern application architecture |
-| Python | Automation, AI, scripting and engineering tools |
-| C | Systems programming and low-level computing |
-
-### Other Languages — Extended Language Universe
-
-The following is the extended catalogue of programming languages, scripting languages, query languages, assembly languages, domain-specific languages and historical computing languages.
-
-**Important:** These are languages to explore, not a declaration of expertise. Not every language has an official logo.
-
-#### Language Icon Collection
+### Other Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=bash,html,css,js,ts,cpp,cs,go,rust,ruby,php,swift,dart,lua,perl,r,scala,elixir,haskell,clojure,ocaml,crystal,julia,fortran,solidity,zig,nim&theme=dark&perline=7"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=THE+LANGUAGE+UNIVERSE;FROM+LOW-LEVEL+TO+HIGH-LEVEL;FROM+HISTORICAL+TO+MODERN;EXPLORE.+LEARN.+ENGINEER."/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=abap,ada,agda,assembly,awk,bash,clojure,crystal,cpp,cs,css,dart,elixir,elm,erlang,fsharp,fortran,go,groovy,haskell,haxe,html,java,javascript,julia,kotlin,lua,matlab,ocaml,perl,php,powershell,prolog,purescript,python,r,ruby,rust,scala,scheme,solidity,sql,swift,typescript,vala,verilog,vhdl,wasm,zig&theme=dark&perline=7"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,vue,svelte,angular,astro,nextjs,nodejs,deno,bun,express,flask,django,fastapi,spring,dotnet,rails,laravel,flutter,unity,unreal&theme=dark&perline=7"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,cassandra,graphql,docker,kubernetes,linux,nginx,git&theme=dark&perline=7"/>
 
 </div>
-
-#### Complete Language Catalogue
-
-<details>
-<summary><b>A — B</b></summary>
-
-A#, .NET, A-0 System, A+, A++, ABAP, ABC, ABC ALGOL, ACC, Accent, Ace DASL, Action!, ActionScript, Actor, Ada, Adenine, AdvPL, Agda, Agilent VEE, Agora, AIMMS, Aldor, Alef, ALF, ALGOL 58, ALGOL 60, ALGOL 68, ALGOL W, Alice, Alma-0, AmbientTalk, Amiga E, AMOS, AMPL, Analitik, AngelScript, Apache Pig Latin, Apex, APL, App Inventor, AppleScript, APT, Arc, ARexx, Argus, Assembly Language, AutoHotkey, AutoIt, AutoLISP, Averest, AWK, Axum, B, Babbage, Ballerina, Bash, BASIC, Batch File, bc, BCPL, BeanShell, BETA, BLISS, Blockly, BlooP, Boo, Boomerang, Bosque, Brainfuck.
-
-</details>
-
-<details>
-<summary><b>C</b></summary>
-
-C, C--, C++, C*, C#, C/AL, Caché ObjectScript, C Shell, Caml, Carbon, Cayenne, CDuce, Cecil, Cesil, Céu, Ceylon, CFEngine, Cg, Ch, Chapel, Charity, Charm, CHILL, CHIP-8, ChucK, Cilk, Claire, Clarion, Clean, Clipper, CLIPS, CLIST, Clojure, CLU, CMS-2, COBOL, CobolScript, Cobra, CoffeeScript, ColdFusion, COMAL, Combined Programming Language, COMIT, Common Intermediate Language, Common Lisp, COMPASS, Component Pascal, Constraint Handling Rules, Converge, Cool, Coq, Coral 66, CorVision, COWSEL, CPL, Cryptol, Crystal, Csound, Cuneiform, Curl, Curry, Cybil, Cyclone, Cypher Query Language, Cython.
-
-</details>
-
-<details>
-<summary><b>D — E</b></summary>
-
-D, Dart, Darwin, DataFlex, Datalog, DATATRIEVE, dBase, dc, DCL, Delphi, DinkC, DIBOL, Dog, Draco, DRAKON, Dylan, DYNAMO, DAX, E, Ease, Easy PL/I, EASYTRIEVE PLUS, eC, ECMAScript, Edinburgh IMP, EGL, Eiffel, ELAN, Elixir, Elm, Emacs Lisp, Emerald, Epigram, EPL, Erlang, es, Escher, ESPOL, Esterel, Etoys, Euclid, Euler, Euphoria, EusLisp Robot Programming Language, CMS EXEC, EXEC 2, Executable UML, Ezhil.
-
-</details>
-
-<details>
-<summary><b>F — G</b></summary>
-
-F, F#, F*, Factor, Fantom, FAUST, FFP, fish, Fjölnir, FL, Flavors, Flex, Flix, FlooP, FLOW-MATIC, FOCAL, FOCUS, FOIL, FORMAC, @Formula, Forth, Fortran, Fortress, FP, FoxBase, FoxPro, Franz Lisp, Futhark, F-Script, Game Maker Language, GameMonkey Script, GAMS, GAP, G-code, GDScript, Genie, GDL, GJ, GEORGE, GLSL, GNU E, GNU Guile, Go, Go!, GOAL, Gödel, Golo, GOM, Google Apps Script, Gosu, GOTRAN, GPSS, GraphTalk, GRASS, Grasshopper, Groovy.
-
-</details>
-
-<details>
-<summary><b>H — I</b></summary>
-
-Hack, HAGGIS, HAL/S, Halide, Hamilton C Shell, Harbour, Hartmann Pipelines, Haskell, Haxe, Hermes, High Level Assembly, HLSL, HolyC, Hop, Hopscotch, Hope, Hume, HyperTalk, Io, Icon, IBM Basic Assembly Language, IBM HAScript, IBM Informix-4GL, IBM RPG, IDL, Idris, Inform.
-
-</details>
-
-<details>
-<summary><b>J — K</b></summary>
-
-JADE, JAL, Janus, JASS, Java, JavaFX Script, JavaScript, JCL, JEAN, Join Java, JOSS, Joule, JOVIAL, Joy, JScript, JScript .NET, Julia, Jython, K, Kaleidoscope, Karel, KEE, Kixtart, Klerer-May System, KIF, Kojo, Kotlin, KRC, KRL, KRYPTON, KornShell, Kodu, Kv.
-
-</details>
-
-<details>
-<summary><b>L</b></summary>
-
-LabVIEW, Ladder, LANSA, Lasso, Lava, LC-3, Lean, Legoscript, LIL, LilyPond, Limbo, Limnor, LINC, Lingo, LINQ, LIS, LISA, Language H, Lisp, Lite-C, Lithe, Little b, LLL, Logo, Logtalk, LotusScript, LPC, LSE, LSL, LiveCode, LiveScript, Lua, Lucid, Lustre, LYaPAS, Lynx.
-
-</details>
-
-<details>
-<summary><b>M</b></summary>
-
-M Formula Language, M2001, M4, M#, Machine Code, MAD, MAD/I, Magik, Magma, Máni, Maple, MAPPER, MARK-IV, Mary, MASM, MATH-MATIC, Mathematica, MATLAB, Maxima, Max, MaxScript, Maya Embedded Language, MDL, Mercury, Mesa, Metafont, MetaQuotes Language, Microcode, MicroScript, MIIS, Milk, MIMIC, Mirah, Miranda, MIVA Script, ML, Model 204, Modelica, Modula, Modula-2, Modula-3, Mohol, MOO, Mortran, Mouse, MPD, MSL, MUMPS, MuPAD, Mutan, Mystic Programming Language.
-
-</details>
-
-<details>
-<summary><b>N — O</b></summary>
-
-NASM, Napier88, Neko, Nemerle, NESL, Net.Data, NetLogo, NetRexx, NewLISP, NEWP, Newspeak, NewtonScript, Nial, Nickle, Nim, Nix, NPL, Not eXactly C, Not Quite C, NSIS, Nu, NWScript, NXT-G, o:XML, Oak, Oberon, OBJ2, Object Lisp, ObjectLOGO, Object REXX, Object Pascal, Objective-C, Objective-J, Obliq, OCaml, occam, occam-π, Octave, OmniMark, Opa, Opal, OpenCL, OpenEdge ABL, OPL, OpenVera, OPS5, OptimJ, Orc, ORCA/Modula-2, Oriel, Orwell, Oxygene, Oz.
-
-</details>
-
-<details>
-<summary><b>P</b></summary>
-
-P, P4, P′′, ParaSail, PARI/GP, Pascal, Pascal Script, PCASTL, PCF, PEARL, PeopleCode, Perl, PDL, Perl 6, Raku, Pharo, PHP, Pico, PicoLisp, Pict, Pike, PILOT, Pipelines, Pizza, PL-11, PL/0, PL/B, PL/C, PL/I, PL/M, PL/P, PL/S, PL/SQL, PL360, PLANC, Plankalkül, Planner, PLEX, PLEXIL, Plus, POP-11, POP-2, PostScript, PortablE, POV-Ray SDL, Powerhouse, PowerBuilder, PowerShell, PPL, Processing, Processing.js, Prograph, PROIV, Prolog, PROMAL, Promela, PROSE Modeling Language, PROTEL, ProvideX, Pro*C, Pure, PureBasic, Pure Data, PureScript, PWCT, Python.
-
-</details>
-
-<details>
-<summary><b>Q — R</b></summary>
-
-Q, Q#, Qalb, Quantum Computation Language, QtScript, QuakeC, QPL, .QL, R, R++, Racket, Raku, RAPID, Rapira, Ratfiv, Ratfor, rc, Reason, REBOL, Red, Redcode, REFAL, REXX, Ring, ROOP, RPG, RPL, RSL, RTL/2, Ruby, Rust.
-
-</details>
-
-<details>
-<summary><b>S</b></summary>
-
-S, S2, S3, S-Lang, S-PLUS, SA-C, SabreTalk, SAIL, SAM76, SAS, SASL, Sather, Sawzall, Scala, Scheme, Scilab, Scratch, Script.NET, Sed, Seed7, Self, SenseTalk, SequenceL, Serpent, SETL, Short Code, SIMPOL, SIGNAL, SiMPLE, SIMSCRIPT, Simula, Simulink, Singularity, SISAL, SLIP, SMALL, Smalltalk, SML, Strongtalk, Snap!, SNOBOL, Snowball, SOL, Solidity, SOPHAEROS, Source, SPARK, Speedcode, SPIN, SP/k, SPS, SQL, SQR, Squeak, Squirrel, SR, S/SL, Starlogo, Strand, Stata, Stateflow, Subtext, SBL, SuperCollider, Superplan, SuperTalk, Swift, Swift Parallel Scripting Language, SYMPL, SystemVerilog.
-
-</details>
-
-<details>
-<summary><b>T — U</b></summary>
-
-T, TACL, TACPOL, TADS, TAL, Tcl, Tea, TECO, TELCOMP, TeX, TEX, TIE, TMG, Tom, TOM, Toi, Topspeed, TPU, Trac, TTM, T-SQL, Transcript, TTCN, Turing, TUTOR, TXL, TypeScript, Tynker, Ubercode, UCSD Pascal, Umple, Unicon, Uniface, UNITY, Unix Shell, UnrealScript.
-
-</details>
-
-<details>
-<summary><b>V — Z</b></summary>
-
-Vala, Verilog, VHDL, Viper, Visual Basic, Visual Basic .NET, Visual C++, Visual DataFlex, Visual DialogScript, Visual Fortran, Visual FoxPro, Visual J++, Visual LISP, Visual Objects, Visual Prolog, VSXu, WATFIV, WATFOR, WebAssembly, WebDNA, Whiley, Winbatch, Wolfram Language, Wyvern, X++, X10, xBase, xBase++, XBL, XC, xHarbour, XL, Xojo, XOTcl, XOD, XPL, XPL0, XQuery, XSB, XSharp, XSLT, Xtend, Yorick, YQL, Yoix, YUI, Z notation, Z Shell, Zebra, ZPL, ZPL2, Zeno, ZetaLisp, Zig, ZOPL, Z++.
-
-</details>
 
 ---
 
 ## 07 — PROJECTS & ENGINEERING WORK
 
 ### MASANSO DHCP SENTINEL
+
 **Network Diagnostics & Rogue DHCP Detection**
 
 A proposed network diagnostic application designed to work with MikroTik RouterOS through SSH/WinBox-compatible command execution.
