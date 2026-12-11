@@ -1,234 +1,308 @@
-# 👨‍💻 Masanso David
-
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c6ff&height=200&section=header&text=Masanso%20David&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
+# 👨‍💻 MASANSO DAVID
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00C6FF&center=true&vCenter=true&width=650&lines=Network+Systems+Engineer;Enterprise+Network+Infrastructure;AI+%26+Cloud+Computing;Software+%26+Systems+Development;Building+Intelligent+Networks" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:071B3A,100:0077B6&height=220&section=header&text=MASANSO%20DAVID&fontSize=48&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=ENGINEERING%20INTELLIGENT%20SYSTEMS&descAlignY=60&descSize=16" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Masa010pro&label=Profile%20views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/Masa010pro?label=Followers&style=social" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=750&lines=NETWORK+ENGINEERING;ARTIFICIAL+INTELLIGENCE;CLOUD+COMPUTING;SOFTWARE+ENGINEERING;BUILDING+INTELLIGENT+NETWORKS." />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Masa010pro&label=PROFILE+VIEWS&color=0077B6&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/Masa010pro?label=FOLLOWERS&style=for-the-badge&color=00A6D6"/>
+  <img src="https://img.shields.io/github/stars/Masa010pro?label=STARS&style=for-the-badge&color=7B2FF7"/>
 </p>
 
 ---
 
-## 🚀 About Me
+# `01` // WHO I AM
 
-I am a technology enthusiast and software and network systems engineer passionate about designing, building, configuring, and optimizing intelligent technology systems.
+I am **Masanso David**, a technology enthusiast and engineer focused on designing, building, configuring, and optimizing intelligent technology systems.
 
-My interests span **Network Engineering, Artificial Intelligence, Cloud Computing, and Software Development.**
+My technical interests and engineering pursuits revolve around four interconnected disciplines:
 
-I enjoy working beyond the application layer, exploring how networks, operating systems, servers, cloud infrastructure, and intelligent software interact to power modern technology.
+- 🌐 **Network Engineering** — Designing, configuring, securing, and optimizing network infrastructure.
+- 🤖 **Artificial Intelligence** — Developing intelligent systems, automation, and AI-powered solutions.
+- ☁️ **Cloud Computing** — Exploring scalable infrastructure, distributed systems, and cloud technologies.
+- 💻 **Software Engineering** — Building practical applications, software systems, and engineering tools.
 
-I am particularly interested in building scalable infrastructure, solving complex networking problems, automating systems, and developing solutions that work in real-world environments.
+I am particularly interested in understanding how infrastructure, operating systems, networks, cloud platforms, and artificial intelligence can work together to create smarter and more autonomous systems.
 
-**My ultimate vision is to build Intelligent Networks — networks that can monitor, analyze, adapt, automate, and optimize themselves through the integration of networking, AI, and cloud technologies.**
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=700&color=00D9FF&center=true&vCenter=true&width=700&lines=Think+Beyond+Connectivity.;Engineer+Beyond+Applications.;Build+Systems+That+Think.;BUILDING+INTELLIGENT+NETWORKS."/>
+</p>
 
 ---
 
-## 🎯 Fields of Specialization
+# `02` // AREAS OF SPECIALIZATION
 
-### 🌐 1. Network Engineering & Infrastructure
+## 🌐 NETWORK ENGINEERING & INFRASTRUCTURE
 
-My primary technical focus is understanding, designing, configuring, troubleshooting, and optimizing network infrastructure, from small-scale deployments to enterprise environments.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020817,40:063B65,100:0077B6&height=180&section=header&text=🌐%20NETWORK%20ENGINEERING&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=CONNECTIVITY%20%7C%20INFRASTRUCTURE%20%7C%20INTELLIGENCE&descSize=12&descAlignY=68" width="100%"/>
+</p>
 
-**Areas of Focus:**
-- Advanced Computer Networking
-- Enterprise Network Architecture and Configuration
-- Routing and Switching
-- Network Design and Infrastructure Deployment
-- VLANs, DHCP, DNS, NAT and IP Address Management
-- Wireless Networking and Access Point Management
-- Network Security and Firewall Configuration
-- Network Monitoring, Analysis and Troubleshooting
-- Network Automation and Infrastructure Management
-- Distributed Networks and LAN/WAN Infrastructure
+<p align="center">
+  <img src="https://img.shields.io/badge/ADVANCED_NETWORKING-00C6FF?style=for-the-badge&logo=cloudflare&logoColor=black"/>
+  <img src="https://img.shields.io/badge/ENTERPRISE_INFRASTRUCTURE-0077B6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NETWORK_ENGINEERING-004E92?style=for-the-badge"/>
+</p>
 
-**Tools & Technologies:**
+My primary engineering focus is the design, configuration, management, troubleshooting, and optimization of computer networks.
 
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-![RouterOS](https://img.shields.io/badge/RouterOS-293239?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+**Areas of Focus**
 
-**Working Environments:** MikroTik RouterOS, WinBox, WebFig, RouterOS CLI, Wireshark, Cisco networking technologies, and Linux networking tools.
+| Domain | Technical Interests |
+|---|---|
+| Network Architecture | Enterprise network design and infrastructure |
+| Routing & Switching | Routing protocols, switching and inter-network communication |
+| Network Administration | Router configuration, network management and monitoring |
+| Network Services | DHCP, DNS, NAT, VLANs and IP addressing |
+| Wireless Networking | Access point management and wireless infrastructure |
+| Network Security | Firewalls, access control and network protection |
+| Network Analysis | Packet inspection, traffic analysis and diagnostics |
+| Network Automation | Infrastructure management and automated troubleshooting |
 
-### 🤖 2. Artificial Intelligence & Intelligent Systems
+**Networking Tools & Platforms**
 
-Exploring the intersection of artificial intelligence, automation, and infrastructure to create systems capable of making intelligent decisions.
+<p align="center">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RouterOS-0077B6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WinBox-005F9E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WebFig-0077B6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+</p>
 
-**Areas of Focus:**
-- Artificial Intelligence and Machine Learning
-- Local and Offline AI Systems
+**Engineering Interest:** Building intelligent network infrastructure capable of monitoring, analyzing, detecting anomalies, and responding to network conditions.
+
+---
+
+## `03` // AI & CLOUD COMPUTING
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:13072E,50:421B80,100:7B2FF7&height=145&section=header&text=🤖%20ARTIFICIAL%20INTELLIGENCE&fontSize=19&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=INTELLIGENCE%20%26%20AUTOMATION&descSize=10&descAlignY=68" width="100%"/>
+</p>
+
+**Artificial Intelligence**
+
+Exploring how intelligent algorithms and AI systems can solve real-world problems, automate processes, and improve infrastructure management.
+
+**Areas of Focus**
+
+- Artificial Intelligence
+- Machine Learning
 - Large Language Models (LLMs)
-- AI Agents and Intelligent Automation
-- AI-Assisted Network Management
-- Intelligent Network Monitoring and Diagnostics
-- AI Integration with Software Systems
-- Self-Managing and Adaptive Infrastructure
+- AI Agents and Automation
+- Local and Offline AI
+- Intelligent Network Management
+- AI-Assisted Diagnostics
+- Predictive Network Analysis
 
-**Technologies:**
+**Technologies**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+</p>
 
-### ☁️ 3. Cloud Computing & Infrastructure
+</td>
+<td width="50%" valign="top">
 
-Interested in building and managing scalable computing environments that connect applications, networks, servers, and intelligent services.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:042B2A,50:086B66,100:00BFA5&height=145&section=header&text=☁️%20CLOUD%20COMPUTING&fontSize=21&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=INFRASTRUCTURE%20%26%20DISTRIBUTED%20SYSTEMS&descSize=9&descAlignY=68" width="100%"/>
+</p>
 
-**Areas of Focus:**
-- Cloud Computing and Infrastructure
+**Cloud Computing**
+
+Exploring scalable computing infrastructure, distributed systems, and the integration of cloud services with intelligent network environments.
+
+**Areas of Focus**
+
+- Cloud Computing Infrastructure
 - Cloud Networking
-- Server Administration and Management
-- Virtualization and Containerization
+- Server Administration
 - Distributed Computing
-- Local Servers and Self-Hosted Infrastructure
-- Cloud-Based Application Deployment
-- Infrastructure Automation
-- Hybrid and Edge Computing
+- Virtualization
+- Containerization
+- Hybrid Infrastructure
+- Edge Computing
+- Self-Hosted Services
 
-### 💻 4. Software Engineering & Development
+**Technologies & Environments**
 
-Building practical software solutions with an interest in system architecture, performance, scalability, and cross-platform development.
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Servers-263238?style=flat-square"/>
+</p>
 
-**Areas of Focus:**
-- Software Architecture and System Design
+</td>
+</tr>
+</table>
+
+---
+
+# `04` // SOFTWARE ENGINEERING
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D25,50:202D66,100:5145CD&height=130&section=header&text=💻%20SOFTWARE%20ENGINEERING&fontSize=28&fontColor=FFFFFF&animation=fadeIn&desc=APPLICATIONS%20%7C%20SYSTEMS%20%7C%20ARCHITECTURE&descSize=12&descAlignY=68" width="100%"/>
+</p>
+
+Building practical software solutions, exploring system architecture, and developing tools that connect software with real-world infrastructure.
+
+**Areas of Focus**
+
 - Android Application Development
-- Backend and Application Development
+- Software Architecture and Design
+- Backend Development
 - Database Design and Management
 - Data Structures and Algorithms
+- Desktop Applications
 - System-Level Programming
-- Desktop and Network Utility Applications
-
----
-
-## 🧠 Technology Stack
+- Network Utility Development
 
 ### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-### Web Technologies
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Mobile Development
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
-### Databases & Infrastructure
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Development Tools
-
-![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-
----
-
-## 🏗️ Projects & Engineering
-
-### 🌐 LAN-Based E-Commerce System
-- Local network-based platform accessible within a community.
-- Server infrastructure supporting multiple users over LAN.
-- Practical implementation of network-based application deployment.
-
-### 🖧 Network Infrastructure & Management
-- MikroTik RouterOS configuration and network administration.
-- DHCP management and rogue DHCP server investigation.
-- Wireless infrastructure and access point management.
-- Network traffic analysis using Wireshark.
-- Network troubleshooting and infrastructure optimization.
-
-### 🤖 Offline AI System
-- Exploring AI systems that operate without internet connectivity.
-- Local AI model deployment and experimentation.
-- Building intelligent solutions for low-connectivity environments.
-
-### 📱 Android Applications
-- Native Android development using Java and Kotlin.
-- Practical application development using Android Studio.
-- Exploring system integration and application architecture.
-
----
-
-## 🎯 Interests & Exploration
-
-- 🌐 Advanced Networking and Infrastructure Engineering
-- 🤖 Artificial Intelligence and Machine Learning
-- ☁️ Cloud Computing and Distributed Systems
-- 🖥️ Operating Systems and Computer Architecture
-- 🔐 Cybersecurity and Network Analysis
-- 🏗️ System Architecture and Engineering
-- 🚀 Space Technology and Exploration
-- 💡 Innovation and Emerging Technologies
-
----
-
-## 🔭 Goals & Vision
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=00C6FF&center=true&vCenter=true&width=700&lines=Building+Intelligent+Networks;Connecting+AI+with+Network+Infrastructure;Engineering+Autonomous+Systems;Designing+Scalable+Cloud+Infrastructure;Making+Networks+Smarter" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,c,html,css&theme=dark"/>
 </p>
 
-My long-term engineering vision is to contribute to the evolution of intelligent network infrastructure.
-
-I aim to combine:
-
-- **Networking:** Reliable, scalable, secure, and high-performance infrastructure.
-- **Artificial Intelligence:** Intelligent monitoring, predictive analysis, automation, and decision-making.
-- **Cloud Computing:** Distributed computing, scalable services, and centralized infrastructure management.
-- **Software Engineering:** Tools and systems that bring everything together.
-
-Ultimately, I want to engineer networks that go beyond connectivity — networks capable of understanding their environments, identifying problems, responding intelligently, and continuously optimizing their performance.
-
-**The Vision: BUILDING INTELLIGENT NETWORKS.**
-
----
-
-## 📊 GitHub Analytics
+### Development Environment
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Masa010pro&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Masa010pro&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masa010pro&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,vscode,git,github,linux,mysql&theme=dark"/>
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+# `05` // ENGINEERING PROJECTS
+
+### 🖧 MASANSO DHCP SENTINEL
+
+**Network Infrastructure Monitoring & Diagnostics**
+
+A proposed network administration utility focused on identifying rogue DHCP servers and investigating DHCP conflicts within MikroTik-managed networks.
+
+- MikroTik RouterOS integration.
+- DHCP server monitoring.
+- Rogue DHCP server detection.
+- MAC address and IP identification.
+- Network diagnostic reporting.
+
+### 🌐 LAN-BASED E-COMMERCE SYSTEM
+
+**Local Network Application Infrastructure**
+
+- Local network-based e-commerce platform.
+- Multi-user access over LAN.
+- Local server deployment.
+- Practical networking and application integration.
+
+### 🤖 OFFLINE AI SYSTEM
+
+**Local Artificial Intelligence**
+
+- Exploring locally hosted AI models.
+- Offline AI experimentation.
+- Intelligent assistance without permanent internet dependency.
+- AI integration with local computing environments.
+
+### 📱 ANDROID APPLICATIONS
+
+**Mobile Software Engineering**
+
+- Native Android development.
+- Java and Kotlin.
+- Android Studio.
+- Application architecture and UI development.
+
+---
+
+# `06` // THE BIGGER VISION
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,30:062B4A,65:153E75,100:5B2EFF&height=180&section=header&text=BUILDING%20INTELLIGENT%20NETWORKS&fontSize=27&fontColor=00D9FF&animation=fadeIn&fontAlignY=42&desc=THE%20INTERSECTION%20OF%20NETWORKS%2C%20AI%20%26%20CLOUD&descSize=12&descAlignY=65" width="100%"/>
+</p>
+
+My long-term engineering vision is to contribute to the development of **Intelligent Networks**.
+
+I envision infrastructure that goes beyond traditional connectivity.
+
+Infrastructure that can:
+
+- **Observe:** Continuously monitor network conditions and infrastructure health.
+- **Understand:** Analyze traffic patterns, performance metrics, and network behavior.
+- **Predict:** Identify potential failures and performance degradation.
+- **Respond:** Automate troubleshooting and infrastructure management.
+- **Adapt:** Dynamically optimize network resources and configurations.
+
+The goal is to integrate:
+
+| Discipline | Contribution |
+|---|---|
+| Networking | Connectivity, infrastructure and communication |
+| Artificial Intelligence | Analysis, prediction and intelligent decisions |
+| Cloud Computing | Scalable and distributed computing resources |
+| Software Engineering | Automation, integration and system development |
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=750&lines=NETWORKS+THAT+THINK.;SYSTEMS+THAT+ADAPT.;INFRASTRUCTURE+THAT+EVOLVES.;BUILDING+INTELLIGENT+NETWORKS."/>
+</p>
+
+---
+
+# `07` // GITHUB ANALYTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Masa010pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=7B2FF7" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Masa010pro&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masa010pro&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF" width="100%"/>
+</p>
+
+---
+
+# `08` // CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
 </p>
 
 ---
 
 <p align="center">
-  <b>BUILDING INTELLIGENT NETWORKS.</b>
-  <br/>
-  Engineering the connection between Networks, AI, Cloud and Software.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B2EFF,50:063B65,100:020817&height=130&section=footer"/>
+</p>
+
+<h2 align="center">BUILDING INTELLIGENT NETWORKS.</h2>
+
+<p align="center">
+  <b>NETWORKING × ARTIFICIAL INTELLIGENCE × CLOUD COMPUTING</b>
 </p>
 
 <p align="center">
-  ⭐ Feel free to explore my repositories and engineering projects.
+  Engineering beyond connectivity. Building beyond limitations.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Masa010pro">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20ENGINEERING%20WORK-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my engineering space.
 </p>
