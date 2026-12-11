@@ -1,4 +1,4 @@
-# MASANSO DAVID | Masa010pro
+# MASANSO DAVID
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 01 — ABOUT ME
+##ABOUT ME
 
 <img align="right" width="290" src="https://github-readme-stats.vercel.app/api?username=Masa010pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=00D4FF"/>
 
